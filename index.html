@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Gem Encyclopedia</title>
+  <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+  <header>
+    <h1>💎 Gem Encyclopedia</h1>
+    <nav>
+      <a href="#encyclopedia">Encyclopedia</a>
+
+      <a href="#horoscope">Birthstone Guide</a>
+            <a href="#personality-gem">Your gem according to your peronality</a>
+    </nav>
+  </header>
+
+  <!-- Gem Encyclopedia -->
+  <section id="encyclopedia">
+    <h2>Explore Gems</h2>
+    <div class="gem-grid">
+
+      <div class="gem-card">
+        <img src="https://i.pinimg.com/736x/4d/a3/a8/4da3a8953f9b3cf5a799d5e8818529e7.jpg" height="200" width="200"
+          alt="Ruby">
+        <h3>Ruby</h3>
+        <p>Symbol of passion and vitality.</p>
+        <span class="fun-fact">Fun Fact: Rubies were traded on the Silk Road!</span>
+      </div>
+
+      <div class="gem-card">
+        <img src="https://i.pinimg.com/1200x/cf/ca/0e/cfca0e7855c93fa40cfec621c0892a0e.jpg" height="200" width="200"
+          alt="Sapphire">
+        <h3>Sapphire</h3>
+        <p>Known for wisdom and royalty.</p>
+        <span class="fun-fact">Fun Fact: Sapphires are second hardest after diamonds!</span>
+      </div>
+
+      <div class="gem-card">
+        <img src="https://i.pinimg.com/736x/ce/94/c0/ce94c01e0173b0097d681c89aeda81df.jpg" height="200" width="200"
+          alt="Emerald">
+        <h3>Emerald</h3>
+        <p>Represents rebirth and love.</p>
+        <span class="fun-fact">Fun Fact: Cleopatra adored emeralds!</span>
+      </div>
+
+      <div class="gem-card">
+        <img src="https://i.pinimg.com/1200x/09/a8/f1/09a8f1eb0adcbdb1cdb8e9c4457f1a7f.jpg" height="200" width="200"
+          alt="Diamond">
+        <h3>Diamond</h3>
+        <p>Symbol of strength and purity.</p>
+        <span class="fun-fact">Fun Fact: Diamonds are the hardest natural material!</span>
+      </div>
+
+      <div class="gem-card">
+        <img src="https://i.pinimg.com/736x/e4/f6/51/e4f651e6c2d88469a25715594b2ab936.jpg" height="200" width="200"
+          alt="Amethyst">
+        <h3>Amethyst</h3>
+        <p>Known for creativity and spirituality.</p>
+        <span class="fun-fact">Fun Fact: Amethyst was once as valuable as ruby!</span>
+      </div>
+
+      <div class="gem-card">
+        <img src="https://i.pinimg.com/1200x/ff/74/93/ff7493cf583cd7c76d6bae55a099ad5d.jpg" height="200" width="200"
+          alt="Topaz">
+        <h3>Topaz</h3>
+        <p>Represents confidence and warmth.</p>
+        <span class="fun-fact">Fun Fact: The largest cut topaz weighs over 20,000 carats!</span>
+      </div>
+
+      <div class="gem-card">
+        <img src="https://i.pinimg.com/1200x/33/fb/58/33fb588d8072ff7e2eada55b6bea1b58.jpg" height="200" width="200"
+          alt="Opal">
+        <h3>Opal</h3>
+        <p>Playful and mystical, full of color.</p>
+        <span class="fun-fact">Fun Fact: Ancient Romans believed opals brought luck!</span>
+      </div>
+
+      <div class="gem-card">
+        <img src="https://i.pinimg.com/736x/b2/b5/40/b2b540a50d5c28c742b1396da630560c.jpg" height="200" width="200"
+          alt="Turquoise">
+        <h3>Turquoise</h3>
+        <p>Adventurous and lucky.</p>
+        <span class="fun-fact">Fun Fact: Turquoise was sacred to Native American tribes!</span>
+      </div>
+      <div class="gem-card">
+        <img src="https://i.pinimg.com/1200x/25/81/5e/25815e7b6bac164f98e0af6a84c553a0.jpg" height="200" width="200"
+          alt="Peridot">
+        <h3>Peridot</h3>
+        <p>Joyful and vibrant, symbol of renewal.</p>
+        <span class="fun-fact">Fun Fact: Peridot is one of the few gems found in meteorites!</span>
+      </div>
+
+      <div class="gem-card">
+        <img src="https://i.pinimg.com/736x/e7/2f/f2/e72ff23a0903a28a442df423e15ef366.jpg" height="200" width="200"
+          alt="Garnet">
+        <h3>Garnet</h3>
+        <p>Energetic and protective.</p>
+        <span class="fun-fact">Fun Fact: Garnets were used as talismans by ancient warriors!</span>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Horoscope -->
+  <section id="horoscope">
+    <h2>Birthstone Guide</h2>
+    <p class="intro">
+      Discover the gem that matches your birth month! Enter your birthday below and
+      we’ll reveal your birthstone along with a playful personality description.
+    </p>
+
+    <div class="birthstone-container">
+      <label for="birthday">Enter your birthday:</label>
+      <input type="date" id="birthday">
+      <button onclick="showBirthstone()">Reveal My Gem</button>
+    </div>
+
+    <div id="birthstoneResult"></div>
+  </section>
+
+  <!-- Historical facts carousel -->
+  <section id="gemCarousel">
+    <h2>Famous Figures & Legends</h2>
+    <div class="carousel">
+      <div class="carousel-item active">
+        <h3>Emerald</h3>
+        <p>Cleopatra adored emeralds, wearing them as symbols of rebirth and love.</p>
+      </div>
+      <div class="carousel-item">
+        <h3>Ruby</h3>
+        <p>Ancient warriors believed rubies granted protection in battle.</p>
+      </div>
+      <div class="carousel-item">
+        <h3>Sapphire</h3>
+        <p>Medieval clergy wore sapphires to symbolize wisdom and purity.</p>
+      </div>
+      <div class="carousel-item">
+        <h3>Diamond</h3>
+        <p>The Koh-i-Noor diamond has a legendary history tied to royalty across empires.</p>
+      </div>
+      <div class="carousel-item">
+        <h3>Turquoise</h3>
+        <p>Native American tribes considered turquoise sacred, a stone of protection.</p>
+      </div>
+    </div>
+
+    <!-- Navigation buttons -->
+    <button class="carousel-btn prev">◀</button>
+    <button class="carousel-btn next">▶</button>
+
+    <!-- Dots -->
+    <div class="carousel-dots"></div>
+  </section>
+
+ 
+    <section id="gemQuiz">
+  <h2>Gem Personality Quiz</h2>
+  <p class="intro">
+    Answer these questions and discover which gem matches your personality!
+  </p>
+
+  <form id="quizForm">
+    <div class="quiz-question">
+      <label>1. What’s your vibe today?</label><br>
+      <input type="radio" name="q1" value="ruby"> Passionate ❤️<br>
+      <input type="radio" name="q1" value="emerald"> Calm 🌿<br>
+      <input type="radio" name="q1" value="diamond"> Strong 💎<br>
+    </div>
+
+    <div class="quiz-question">
+      <label>2. Pick your favorite activity:</label><br>
+      <input type="radio" name="q2" value="sapphire"> Reading 📚<br>
+      <input type="radio" name="q2" value="topaz"> Partying 🎉<br>
+      <input type="radio" name="q2" value="amethyst"> Creating 🎨<br>
+    </div>
+
+    <div class="quiz-question">
+      <label>3. Which color speaks to you?</label><br>
+      <input type="radio" name="q3" value="opal"> Rainbow 🌈<br>
+      <input type="radio" name="q3" value="turquoise"> Blue-green 🌊<br>
+      <input type="radio" name="q3" value="garnet"> Deep red 🍷<br>
+    </div>
+
+    <div class="quiz-question">
+      <label>4. What’s your ideal weekend?</label><br>
+      <input type="radio" name="q4" value="emerald"> Nature hike 🌲<br>
+      <input type="radio" name="q4" value="diamond"> Gym workout 🏋️<br>
+      <input type="radio" name="q4" value="amethyst"> Painting or music 🎶<br>
+    </div>
+
+    <div class="quiz-question">
+      <label>5. Which trait do you value most?</label><br>
+      <input type="radio" name="q5" value="ruby"> Courage 💪<br>
+      <input type="radio" name="q5" value="sapphire"> Wisdom 🧠<br>
+      <input type="radio" name="q5" value="opal"> Playfulness 😄<br>
+    </div>
+<button type="button">Reveal My Gem</button>
+  </form>
+
+  <div id="quizResult"></div>
+</section>
+ 
+
+<footer id="siteFooter">
+  <div class="footer-content">
+    <p>&copy; 2026 Gem Encyclopedia by Maisaa</p>
+
+</footer>
+ <script src="index.js"></script>
+</body>
+</html>
